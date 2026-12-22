@@ -53,8 +53,10 @@ a published checksum. If a new version does not start, the previous one comes ba
 
 ## Privacy
 
-Alakrity runs on your computer and uploads nothing: videos, prompts and history stay there. It asks its site only for
-the newest version number. Your agent and the generators you use still see what you send them.
+Alakrity runs on your computer: videos, prompts and history stay there and are never uploaded. The app asks its site for
+new versions and the pipeline list, and the site counts downloads as daily totals. Anonymous usage counts are sent only if
+you say yes; you can see exactly what is sent, or turn it off, at any time. Your agent and the generators you use still see
+what you send them.
 
 ## What is tested
 
