@@ -1,0 +1,40 @@
+name: Something does not work
+description: The install, the app or the agent did something wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please leave out passwords, keys, private files and personal details. Tip: ask your agent to fill this in."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked the agent, what you expected, what you got.
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options: [Claude Code, Codex, Antigravity, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Status
+      description: Ask your agent to "check Alakrity" and paste the answer. Remove your user name from the paths.
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: If the app did not start, the last lines of ~/.alakrity/app.log. Read them before pasting.
+      render: text
