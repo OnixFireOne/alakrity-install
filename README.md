@@ -61,7 +61,8 @@ the newest version number. Your agent and the generators you use still see what 
 | | |
 |---|---|
 | macOS with Claude Code | installed, used and updated from the phrases above |
-| Codex, Antigravity | supported by the installer; a full install from the phrase is not tested yet |
+| macOS with Codex | installed and used from the command line. Codex protects its own settings folder, so it may ask you to allow the installer; that step in the Codex app is not tested yet |
+| Antigravity | supported by the installer, not tested yet |
 | Windows, Linux | should work, not tested yet |
 
 ## Problems and ideas
