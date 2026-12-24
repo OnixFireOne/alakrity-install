@@ -65,7 +65,8 @@ what you send them.
 | macOS with Claude Code | installed, used and updated from the phrases above |
 | macOS with Codex | installed and used from the command line. Codex protects its own settings folder, so it may ask you to allow the installer; that step in the Codex app is not tested yet |
 | Antigravity | supported by the installer, not tested yet |
-| Windows, Linux | should work, not tested yet |
+| Linux | install, update and removal checked on Debian, Ubuntu, Fedora and Alpine (in containers); a real agent chat is not tested yet |
+| Windows | should work, not tested yet |
 
 ## Problems and ideas
 
